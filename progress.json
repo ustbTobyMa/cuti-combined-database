@@ -1,0 +1,62 @@
+{
+  "last_run_date": "2026-07-03T04:22:21.278261+00:00",
+  "current_topic": "Merged preview database created from cu-ti-mac and CU-Ti-taishiji/CuTi_database.",
+  "next_topic": "Review source_map.csv for DOI/title/patent family duplicates, then decide whether to deduplicate mechanical records across patent families.",
+  "summary": {
+    "source_rows": 163,
+    "literature_rows": 131,
+    "patent_rows": 32,
+    "mechanical_records": 436,
+    "evidence_rows": 1820,
+    "complete_ys_uts_el": 158,
+    "target_window_candidates": 52,
+    "el_ge_6": 189,
+    "shared_source_groups": 6,
+    "records_by_source_database": {
+      "mac": 274,
+      "desktop": 162
+    },
+    "records_by_source_category": {
+      "literature": 165,
+      "patent": 271
+    },
+    "source_types": {
+      "table": 6,
+      "patent_table": 268,
+      "patent_text": 3,
+      "main_text": 6,
+      "abstract": 16,
+      "fulltext_pdf_table": 19,
+      "publisher_preview_abstract": 3,
+      "secondary_review": 2,
+      "abstract_preview_and_search_indexed_snippet": 2,
+      "full_pdf": 12,
+      "public_ocr_fulltext": 3,
+      "abstract_preview": 15,
+      "abstract_snippet": 3,
+      "figshare_abstract": 1,
+      "institutional_metadata_abstract": 1,
+      "sciencedirect_preview": 9,
+      "secondary_summary_with_doi": 1,
+      "fulltext_html_table": 3,
+      "fulltext_pdf": 30,
+      "fulltext_pdf_table_accepted_version": 4,
+      "researchgate_public_fulltext": 7,
+      "publisher_preview_snippet": 12,
+      "publisher_abstract_html; researchgate_author_fulltext_page": 1,
+      "open_fulltext_html": 2,
+      "publisher_preview": 2,
+      "crossref_abstract": 1,
+      "abstract_preview_snippet": 1,
+      "publisher_abstract_preview": 2,
+      "publisher_open_pdf_html": 1
+    },
+    "review_status": {
+      "manual_review_required": 325,
+      "reviewed_no_elongation_reported": 11,
+      "reviewed_no_uts_elongation_reported": 62,
+      "reviewed": 12,
+      "reviewed_no_yield_elongation_reported": 26
+    }
+  }
+}

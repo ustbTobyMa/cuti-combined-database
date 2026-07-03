@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cu-Ti Literature Database"
+  short_description: "Collect Cu-Ti literature and patent data."
+  default_prompt: "Use this skill to continue, merge, audit, validate, or report the Cu-Ti literature and patent mechanical-property database. Read progress.json, database CSVs, latest reports, and logs first; extract only traceable composition-processing-property-source records."

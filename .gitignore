@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+
+# Local provenance archive with third-party PDFs/HTML/tmp renders.
+# Keep this on the local machine; do not publish it to the public GitHub repo.
+source_archives/
+
+# Local spreadsheet/cache outputs can be regenerated from CSV.
+*.tmp
+~$*
